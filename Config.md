@@ -4,8 +4,8 @@
 constantRegenRate|Integer|80 ticks|How often the constant regen is applied (in ticks)
 constantRegenAmount|Float|0|How much health is regened when constant regen is applied (in health points)
  | | | 
-constantHungerRate|Integer|80 ticks|How often the constant hunger is applied (in ticks)
-constantHungerAmount|Float|0|How much exhaustion is added when constant regen is applied
+constantExhaustionRate|Integer|80 ticks|How often the constant exhaustion is applied (in ticks)
+constantExhaustionAmount|Float|0|How much exhaustion is added when constant regen is applied
  | | | 
 starvationDamageRate|Integer|80 ticks|How often damage applies when you have no hunger (in ticks)
 starvationDamageAmount|Float|1|How much the player is damaged when starvation damage is applied (in health points)
