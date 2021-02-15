@@ -1,17 +1,32 @@
-**Option**|**Type**|**Default**|**Description**
+20 ticks ≈ 1 second
+**Option**|**Type**|**Default *(Vanilla)***|**Description**
 -----:|:-----:|:-----:|:-----
-constantRegenRate|Integer|80 ticks / 4 secs|How often the constant regen is applied (in ticks)
-constantRegenAmount|Float|0 (disabled)|How much health is regened when constant regen is applied (in health points)
+constantRegenRate|Integer|80 ticks|How often the constant regen is applied (in ticks)
+constantRegenAmount|Float|0|How much health is regened when constant regen is applied (in health points)
  | | | 
-constantHungerRate|Integer|80 ticks / 4 secs|How often the constant hunger is applied (in ticks)
-constantHungerAmount|Float|0 (disabled)|How much exhaustion is added when constant regen is applied
+constantHungerRate|Integer|80 ticks|How often the constant hunger is applied (in ticks)
+constantHungerAmount|Float|0|How much exhaustion is added when constant regen is applied
  | | | 
-foodRegenRate|Integer|80 ticks / 4 secs|How often regen from food is applied in ticks
-foodRegenHealthMultiplier|Float|1 (disabled)|Multiplier on how much regen you get from food regen
-foodRegenExhaustionMultiplier|Float|1 (disabled)|Multiplier on how much exhaustion you get from food regen
+starvationDamageRate|Integer|80 ticks|How often damage applies when you have no hunger (in ticks)
+starvationDamageAmount|Float|1|How much the player is damaged when starvation damage is applied (in health points)
  | | | 
-dynamicRegenRateCurve|Curve|`DISABLED`|The curved used for Dynamic Regen (read *Dynamic Regen*)
-dynamicRegenRateMultiplier|Float|1|Stretches or Compresses the curve used (read *Dynamic Regen*)
+foodRegenRate|Integer|80 ticks|How often regen from food is applied (in ticks)
+foodRegenHealthMultiplier|Float|1 |Multiplier on how much regen you get from food regen
+foodRegenExhaustionMultiplier|Float|1|Multiplier on how much exhaustion you get from food regen
+foodRegenMinimumHunger|Integer|18| The minimum amount of hunger you need for food regen to apply
+ | | | 
+hyperFoodRegenRate|Integer|80 ticks|How often hyper-regen from food is applied (in ticks) (see *What is hyper-regen?*)
+hyperFoodRegenHealthMultiplier|Float|1 |Multiplier on how much regen you get from food hyper-regen (see *What is hyper-regen?*)
+hyperFoodRegenExhaustionMultiplier|Float|1|Multiplier on how much exhaustion you get from food hyper-regen (see *What is hyper-regen?*)
+hyperFoodRegenMinimumHunger|Integer|18| The minimum amount of hunger you need for food hyper-regen to apply (see *What is hyper-regen?*)
+ | | | 
+dynamicRegenRateCurve|Curve|`DISABLED`|The curved used for Dynamic Regen (see *Dynamic Regen*)
+dynamicRegenRateMultiplier|Float|1|Stretches or Compresses the curve used (see *Dynamic Regen*)
+
+**What is hyper regen?**
+In minecraft, there's two levels of healing you can get from food. This wiki page refers to them as hyper and normal.
+* **Hyper** is when you have a full hunger bar and some saturation
+* **Normal** is when yo have 18 or more hunger points
 
 **Dynamic Regen:**
 <br>A multiplier placed on the regen rates based on the player's health. The exact formula depends on which curve you use. All of them use steps as an increment.
