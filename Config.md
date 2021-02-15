@@ -24,7 +24,7 @@ dynamicRegenRateCurve|Curve|`DISABLED`|The curved used for Dynamic Regen (see *D
 dynamicRegenRateMultiplier|Float|1|Stretches or Compresses the curve used (see *Dynamic Regen*)
 
 **What is hyper regen?**
-In minecraft, there's two levels of healing you can get from food. This wiki page refers to them as hyper and normal.
+<br>In minecraft, there's two levels of healing you can get from food. This wiki page refers to them as hyper and normal.
 * **Hyper** is when you have a full hunger bar and some saturation
 * **Normal** is when yo have 18 or more hunger points
 
