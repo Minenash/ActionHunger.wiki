@@ -22,3 +22,7 @@ dynamicRegenRateMultiplier|Float|1|Stretches or Compresses the curve used (read 
 <br>`LINEAR` - step
 <br>`QUADRATIC` - step^2
 <br>`EXPONENTIAL` - e^step
+
+Want the regen rate when you're at the lowest health to be x times longer than what it would be with full health, and want it to have equal steps along the way?
+<br>Set `dynamicRegenRateCurve` to LINEAR
+<br>Set `dynamicRegenRateMultiplier` using this formula: `(xTimesLonger - 1)/ 20`
