@@ -9,7 +9,7 @@
 <br>[float]`foodRegenExhaustionMultiplier` - Multiplier on how much exhaustion you get from food regen
 
 **Dynamic Regen:**
-A multiplier placed on the regen rates. The exact formula depends on which curve you use. All of them use steps as an increment.
+<br>A multiplier placed on the regen rates. The exact formula depends on which curve you use. All of them use steps as an increment.
 <br>_Step Formula:_
 <br>`step = (20 - playerHealth) * dynamicRegenRateMultiplier + 1`
 <br>_Formulas for specifc curves:_
