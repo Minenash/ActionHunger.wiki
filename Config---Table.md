@@ -16,7 +16,7 @@ dynamicRegenRateMultiplier|Float|1|Stretches or Compresses the curve used (read 
 **Dynamic Regen:**
 <br>A multiplier placed on the regen rates based on the player's health. The exact formula depends on which curve you use. All of them use steps as an increment.
 <br>_Step Formula:_
-<br>`step = (20 - playerHealth) * dynamicRegenRateMultiplier + 1`
+<br>`step = ((20 - playerHealth) * dynamicRegenRateMultiplier) + 1`
 <br>_Formulas for specifc curves:_
 <br>`DISABLED` - 1 (no change)
 <br>`LINEAR` - step
