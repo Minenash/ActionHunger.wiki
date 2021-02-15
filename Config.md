@@ -28,15 +28,17 @@ dynamicRegenRateMultiplier|Float|1|Stretches or Compresses the curve used (see *
 * **Hyper** is when you have a full hunger bar and some saturation
 * **Normal** is when yo have 18 or more hunger points
 
+If the hyper level applies, then the normal doesn't 
+
 **Dynamic Regen:**
 <br>A multiplier placed on the regen rates based on the player's health. The exact formula depends on which curve you use. All of them use steps as an increment.
 <br>_Step Formula:_
 <br>`step = ((20 - playerHealth) * dynamicRegenRateMultiplier) + 1`
 <br>_Formulas for specifc curves:_
-<br>`DISABLED` - 1 (no change)
-<br>`LINEAR` - step
-<br>`QUADRATIC` - step^2
-<br>`EXPONENTIAL` - e^step
+* `DISABLED` - 1 (no change)
+* `LINEAR` - step
+* `QUADRATIC` - step^2
+* `EXPONENTIAL` - e^step
 
 Want the regen rate when you're at the lowest health to be x times longer than what it would be with full health, and want it to have equal steps along the way?
 <br>Set `dynamicRegenRateCurve` to LINEAR
