@@ -94,7 +94,7 @@ Example HealthEffect with all the options used:
   "amplifier": 0,
   "amplifierCurve": DISABLED,
   "amplifierCurveMultiplier": 1.0,
-  "useFoodInsteadOfHealthForAmplifierCurve": false,
+  "useFoodInsteadOfHealthForAmplifierCurve": false
 }
 ```
 This will apply slowness with no amplification (same as `/effect give @p slowness DURATION 0`) when a player has between 0-15 health and 0-10 hunger. With no change in amplification as health or hunger go down. All of these fields is options (except `effect`).
