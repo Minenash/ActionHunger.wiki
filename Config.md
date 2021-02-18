@@ -22,10 +22,10 @@ hyperFoodRegenMinimumHunger|Integer|20| The minimum amount of hunger you need fo
  | | | 
 dynamicRegenRateCurve|Curve|`DISABLED`|The curved used for Dynamic Regen (see *Dynamic Regen*)
 dynamicRegenRateMultiplier|Float|1|Stretches or Compresses the curve used (see *Dynamic Regen*)
-dynamicRegenOnConstantRegen|Boolean|TRUE|If Dynamic Regen should apply to regen from constant regen
-dynamicRegenOnConstantExhaustion|Boolean|TRUE|If Dynamic Regen should apply to exhaustion from constant exhaustion
-dynamicRegenOnFoodRegen|Boolean|TRUE|If Dynamic Regen should apply to regen from food regen
-dynamicRegenOnHyperFoodRegen|Boolean|TRUE|If Dynamic Regen should apply to regen from hyper food regen
+dynamicRegenOnConstantRegen|Boolean|True|If Dynamic Regen should apply to regen from constant regen
+dynamicRegenOnConstantExhaustion|Boolean|True|If Dynamic Regen should apply to exhaustion from constant exhaustion
+dynamicRegenOnFoodRegen|Boolean|True|If Dynamic Regen should apply to regen from food regen
+dynamicRegenOnHyperFoodRegen|Boolean|True|If Dynamic Regen should apply to regen from hyper food regen
  | | | 
 spawnHealth|Integer|20|How much health the player should spawn with
 spawnHunger|Integer|20|How much hunger the player should spawn with
@@ -44,14 +44,14 @@ walkingOnWaterExhaustionMultiplier|Float|0.1|How much exhaustion you get from wa
 hungerFromFoodMultiplier|Float|1|Modifier on how much hunger you get from eating
 saturationFromFoodMultiplier|Float|1|Modifier on how much saturation you get from eating
  | | | 
-disableRegenWhenUsingShield|Boolean|FALSE|Disables all regen while using a shield
+disableRegenWhenUsingShield|Boolean|False|Disables all regen while using a shield
 shieldExhaustionRate|Integer|80|How often exhaustion from using a shield is applied
 shieldExhaustionAmount|Float|0|How much exhaustion is applied when using a shield
  | | | 
 sleepExhaustionAmount|Float|0|How much exhaustion is applied when a player has slept through the night
 dynamicSleepExhaustionAmount|Float|0|How much exhaustion is applied every in-game hour the player is asleep
  | | | 
-debug|Boolean|FALSE|Shows how much regen a player gets and some applications of exhaustion. Not recommended if there’s more than one player
+debug|Boolean|False|Shows how much regen a player gets and some applications of exhaustion. Not recommended if there’s more than one player
  | | | 
 effects|Array|Empty (`[ ]`)|List of HealthEffects (see *HealthEffects*)
 
