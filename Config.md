@@ -22,6 +22,38 @@ hyperFoodRegenMinimumHunger|Integer|20| The minimum amount of hunger you need fo
  | | | 
 dynamicRegenRateCurve|Curve|`DISABLED`|The curved used for Dynamic Regen (see *Dynamic Regen*)
 dynamicRegenRateMultiplier|Float|1|Stretches or Compresses the curve used (see *Dynamic Regen*)
+dynamicRegenOnConstantRegen|Boolean|TRUE|If Dynamic Regen should apply to regen from constant regen
+dynamicRegenOnConstantExhaustion|Boolean|TRUE|If Dynamic Regen should apply to exhaustion from constant exhaustion
+dynamicRegenOnFoodRegen|Boolean|TRUE|If Dynamic Regen should apply to regen from food regen
+dynamicRegenOnHyperFoodRegen|Boolean|TRUE|If Dynamic Regen should apply to regen from hyper food regen
+ | | | 
+spawnHealth|Integer|20|How much health the player should spawn with
+spawnHunger|Integer|20|How much hunger the player should spawn with
+ | | | 
+foodLevelForSprint|Integer|6|How much hunger is needed to sprint (Client-side only rn)
+ | | | 
+jumpExhaustionAmount|Float|0.05|How much exhaustion you get from normal jumping
+sprintJumpExhaustionAmount|Float|0.2|How much exhaustion you get from sprint jumping
+walkingExhaustionMultiplier|Float|0|How much exhaustion you get from walking 1cm
+sprintingExhaustionMultiplier|Float|0.1|How much exhaustion you get from sprinting 1cm
+crouchingExhaustionMultiplier|Float|0|How much exhaustion you get from crouch walking 1cm
+swimmingExhaustionMultiplier|Float|0.1|How much exhaustion you get from swimming 1c
+walkingUnderwaterExhaustionMultiplier|Float|0.1|How much exhaustion you get from walking underwater 1cm
+walkingOnWaterExhaustionMultiplier|Float|0.1|How much exhaustion you get from walking on water 1cm
+ | | | 
+hungerFromFoodMultiplier|Float|1|Modifier on how much hunger you get from eating
+saturationFromFoodMultiplier|Float|1|Modifier on how much saturation you get from eating
+ | | | 
+disableRegenWhenUsingShield|Boolean|FALSE|Disables all regen while using a shield
+shieldExhaustionRate|Integer|80|How often exhaustion from using a shield is applied
+shieldExhaustionAmount|Float|0|How much exhaustion is applied when using a shield
+ | | | 
+sleepExhaustionAmount|Float|0|How much exhaustion is applied when a player has slept through the night
+dynamicSleepExhaustionAmount|Float|0|How much exhaustion is applied every in-game hour the player is asleep
+ | | | 
+debug|Boolean|FALSE|Shows how much regen a player gets and some applications of exhaustion. Not recommended if there’s more than one player
+ | | | 
+effects|Array|Empty (`[ ]`)|List of HealthEffects (see *HealthEffects*)
 
 **FoodRegen vs HyperFoodRegen**
 <br>In minecraft, there's two levels of healing you can get from food. This wiki page refers to them as hyper and normal.
@@ -48,3 +80,21 @@ If the hyper level applies, then the normal doesn't
 Want the regen rate when you're at the lowest health to be x times longer than what it would be with full health, and want it to have equal steps along the way?
 <br>Set `dynamicRegenRateCurve` to LINEAR
 <br>Set `dynamicRegenRateMultiplier` using this formula: `(xTimesLonger - 1)/ 20`
+
+**HealthEffects:**
+HealthEffects are status effects that are applied to player with a certain health, hunger, or both. The amplification can also scale based on the health/hunger using a curve.
+Example HealthEffect with all the options used:
+```json
+{
+  "effect": "slowness",
+  "healthLowBound": 0,
+  "healthHighBound": 15,
+  "hungerLowBound": 0,
+  "hungerHighBound": 10,
+  "amplifier": 0,
+  "amplifierCurve": DISABLED,
+  "amplifierCurveMultiplier": 1.0,
+  "useFoodInsteadOfHealthForAmplifierCurve": false,
+}
+```
+This will apply slowness with no amplification (same as `/effect give @p slowness DURATION 0`) when a player has between 0-15 health and 0-10 hunger. With no change in amplification as health or hunger go down. All of these fields is options (except `effect`).
