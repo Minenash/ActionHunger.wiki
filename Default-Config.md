@@ -1,4 +1,4 @@
-The only things modified, was the HealthEffects and SleepEffects, to show the syntax of them, **they are not default**.
+The only things modified was the HealthEffects and SleepEffects, to show the syntax of them, **they are not default**.
 ```json
 {
   "constantRegenRate": 80,
