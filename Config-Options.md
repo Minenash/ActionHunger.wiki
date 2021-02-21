@@ -93,7 +93,7 @@ Example HealthEffect with all the options used:
   "hungerLowBound": 0,
   "hungerHighBound": 10,
   "amplifier": 0,
-  "amplifierCurve": DISABLED,
+  "amplifierCurve": "DISABLED",
   "amplifierCurveMultiplier": 1.0,
   "useFoodInsteadOfHealthForAmplifierCurve": false
 }
