@@ -54,6 +54,7 @@ dynamicSleepExhaustionAmount|Float|0|How much exhaustion is applied every in-gam
 debug|Boolean|False|Shows how much regen a player gets and some applications of exhaustion. Not recommended if there’s more than one player
  | | | 
 effects|Array|Empty (`[ ]`)|List of HealthEffects (see *HealthEffects*)
+sleepEffects|Array|Empty (`[ ]`)|List of SleepEffects (see *SleepEffects*)
 
 **FoodRegen vs HyperFoodRegen**
 <br>In minecraft, there's two levels of healing you can get from food. This wiki page refers to them as hyper and normal.
@@ -98,3 +99,13 @@ Example HealthEffect with all the options used:
 }
 ```
 This will apply slowness with no amplification (same as `/effect give @p slowness DURATION 0`) when a player has between 0-15 health and 0-10 hunger. With no change in amplification as health or hunger go down. All of these fields is options (except `effect`).
+
+**SleepEffects:**
+Compared to HealthEffects, this is relatively simple. These effects are applied whenever the player sleeps through the night. The `duration` is in ticks.
+```json
+{
+  "effect": "slowness",
+  "amplifier": 3,
+  "duration": 1200
+}
+```
