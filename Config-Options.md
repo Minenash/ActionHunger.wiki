@@ -85,6 +85,7 @@ Want the regen rate when you're at the lowest health to be x times longer than w
 **HealthEffects:**
 HealthEffects are status effects that are applied to player with a certain health, hunger, or both. The amplification can also scale based on the health/hunger using a curve.
 Example HealthEffect with all the options used:
+**All of these fields are options** (except `effect`)
 ```json
 {
   "effect": "slowness",
@@ -101,4 +102,4 @@ Example HealthEffect with all the options used:
   "onSleepDuration": 0
 }
 ```
-This will apply slowness with no amplification (same as `/effect give @p slowness DURATION 0`) when a player has between 0-15 health and 0-10 hunger. With no change in amplification as health or hunger go down. And since we didn't set onSleep to true, this will apply all the time instead of only when the player sleeps. **All of these fields are options** (except `effect`).
+This will apply slowness with no amplification (same as `/effect give @p slowness DURATION 0`) when a player has between 0-15 health and 0-10 hunger. With no change in amplification as health or hunger go down. And since we didn't set onSleep to true, this will apply all the time instead of only when the player sleeps.
