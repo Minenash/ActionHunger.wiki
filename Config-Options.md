@@ -95,17 +95,10 @@ Example HealthEffect with all the options used:
   "amplifier": 0,
   "amplifierCurve": "DISABLED",
   "amplifierCurveMultiplier": 1.0,
-  "useFoodInsteadOfHealthForAmplifierCurve": false
+  "amplifierCurveSource": "HEALTH",
+  
+  "onSleep": false,
+  "onSleepDuration": 0
 }
 ```
-This will apply slowness with no amplification (same as `/effect give @p slowness DURATION 0`) when a player has between 0-15 health and 0-10 hunger. With no change in amplification as health or hunger go down. All of these fields is options (except `effect`).
-
-**SleepEffects:**
-Compared to HealthEffects, this is relatively simple. These effects are applied whenever the player sleeps through the night. The `duration` is in ticks.
-```json
-{
-  "effect": "slowness",
-  "amplifier": 3,
-  "duration": 1200
-}
-```
+This will apply slowness with no amplification (same as `/effect give @p slowness DURATION 0`) when a player has between 0-15 health and 0-10 hunger. With no change in amplification as health or hunger go down. And since we didn't set onSleep to true, this will apply all the time instead of only when the player sleeps. **All of these fields are options** (except `effect`).
